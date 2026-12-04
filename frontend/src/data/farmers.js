@@ -1,0 +1,26 @@
+export const farmers = [
+  {
+    id: 'marie-uwase',
+    name: 'Marie Uwase',
+    location: 'Nyagatare, Eastern Province',
+    district: 'Nyagatare',
+    description: 'Fresh produce, honest relationships. A better harvest for everyone.',
+    profileImage: '/images/farmers/marie-uwase.png',
+    bannerImage: '/images/banners/farmer-storefront.png',
+    verified: true,
+    memberSince: 2023,
+    productIds: ['fresh-tomatoes', 'hass-avocados', 'irish-potatoes', 'red-kidney-beans'],
+  },
+  {
+    id: 'eric-niyonzima',
+    name: 'Eric Niyonzima',
+    location: 'Rulindo, Northern Province',
+    district: 'Rulindo',
+    description: 'Growing export-quality avocados with care in northern Rwanda.',
+    profileImage: '/images/farmers/eric.jpg',
+    bannerImage: '/images/banners/farmer-storefront.png',
+    verified: true,
+    memberSince: 2023,
+    productIds: ['hass-avocados'],
+  },
+];

@@ -1,0 +1,285 @@
+.farmer-shell{min-height:100vh;background:#f7f8f4;color:#26332b;font-size:13px}
+.farmer-sidebar{position:fixed;z-index:25;inset:0 auto 0 0;width:224px;background:#fff;border-right:1px solid #e8ece8;display:flex;flex-direction:column}
+.farmer-brand{height:80px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #f0f2f0}
+.farmer-brand img{width:112px;height:66px;object-fit:contain}
+.farmer-nav-label{padding:32px 24px 12px;color:#7f8982;font-size:9px;font-weight:700;letter-spacing:.1px}
+.farmer-nav{padding:0 12px;display:grid;gap:4px}
+.farmer-nav-link{height:42px;border-radius:6px;display:flex;align-items:center;gap:12px;padding:0 15px;color:#68746c;font-size:12px}
+.farmer-nav-link.active{background:#e8f0e9;color:#176047;font-weight:700}
+.farmer-sidebar-bottom{margin-top:auto;padding:0 16px 24px}
+.farmer-support{height:124px;border-radius:11px;background:#eaf2eb;padding:17px 15px;display:flex;flex-direction:column;font-size:11px}
+.farmer-support strong{color:#176047;font-size:12px;margin-bottom:8px}.farmer-support>span{color:#78847c;font-size:10px}
+.farmer-support button{height:40px;margin-top:auto;border:1px solid #e1e9e2;border-radius:7px;background:#fff;color:#176047;font-size:10px;font-weight:700}
+.farmer-support button span{margin-left:5px}
+.farmer-language{height:46px;display:flex;align-items:flex-end;color:#89928b;font-size:9px}
+.farmer-main{min-height:100vh;margin-left:224px}
+.farmer-header{height:80px;border-bottom:1px solid #eff2ef;background:#fff;display:grid;grid-template-columns:400px 1fr auto;align-items:center;padding:0 34px 0 40px;position:relative;z-index:20}
+.farmer-workspace-name{color:#728077;font-size:12px}
+.farmer-search{height:40px;width:340px;display:flex;align-items:center;gap:9px;color:#87918b;padding:0 12px}
+.farmer-search input{border:0;outline:0;background:transparent;width:100%;font-size:11px;color:#344138}
+.farmer-header-actions{display:flex;align-items:center;gap:20px}
+.farmer-header-actions button{border:0;background:none;color:#718077;display:flex;align-items:center;gap:4px;padding:6px 0;font-size:11px;white-space:nowrap}
+.farmer-header-actions .farmer-user-menu{margin-left:42px;color:#176047;font-weight:700}
+.farmer-popover{position:absolute;z-index:40;right:24px;top:66px;min-width:150px;border:1px solid #e0e7e1;border-radius:8px;background:#fff;padding:9px;box-shadow:0 10px 24px #1e352012}
+.farmer-popover button,.farmer-popover a{display:flex;width:100%;height:34px;align-items:center;text-align:left;border:0;background:#fff;font-size:11px;color:#445148;padding:0 6px;text-decoration:none}
+.farmer-popover.language{right:320px}.farmer-popover.notifications{right:100px;width:245px;padding:14px}.farmer-popover.notifications strong{display:flex;gap:7px;align-items:center;font-size:11px}.farmer-popover.notifications p{font-size:10px;color:#68746c;line-height:1.5}
+.farmer-popover.help{right:220px;width:230px;padding:14px}.farmer-popover.help strong{font-size:11px}.farmer-popover.help p{font-size:10px;color:#68746c;line-height:1.5}
+.farmer-content{padding:36px 40px 54px}
+.farmer-page{max-width:1136px;margin:0 auto}
+.farmer-page-heading{min-height:78px;display:flex;align-items:flex-start;justify-content:space-between}
+.farmer-page-heading h1{margin:0;font-size:30px;line-height:1.2;letter-spacing:-.7px;font-weight:700}
+.farmer-page-heading p{margin:8px 0 0;color:#7b867e;font-size:13px}
+.farmer-breadcrumb{display:block;margin-bottom:14px;color:#647269;font-size:9px;font-weight:700}
+.farmer-primary,.farmer-secondary,.farmer-danger-button{height:44px;padding:0 20px;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:7px;font-size:11px;font-weight:700;cursor:pointer;text-decoration:none}
+.farmer-primary{background:#176047;color:#fff}.farmer-secondary{border:1px solid #dfe6e0;background:#fff;color:#176047}.farmer-danger-button{background:#b74638;color:#fff}
+.farmer-page-heading>.farmer-primary{margin-top:14px;min-width:156px}
+.farmer-overview-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:5px 0 24px}
+.farmer-stat{height:126px;border:1px solid #e1e7e1;border-radius:12px;background:#fff;padding:19px}
+.farmer-stat>span{display:block;color:#718078;font-size:12px;margin-bottom:12px}.farmer-stat strong{display:block;font-size:28px;line-height:1.05}.farmer-stat small{display:block;color:#176047;font-size:10px;margin-top:12px}
+.farmer-overview-middle{display:grid;grid-template-columns:minmax(0,1.88fr) minmax(290px,.96fr);gap:24px}
+.farmer-card{border:1px solid #e0e7e1;border-radius:12px;background:#fff}
+.farmer-main .farmer-card:not(.inquiry-list-card):not(.inquiry-detail-card){display:block;grid-template-columns:none;align-content:normal;gap:0;margin:0}
+.farmer-main .farmer-card p{display:block}
+.views-card{height:300px;padding:20px 22px 14px}
+.farmer-card-title{display:flex;align-items:flex-start;justify-content:space-between}
+.farmer-card-title h2,.farmer-card>h2{font-size:17px;margin:0;font-weight:700}
+.farmer-card-title h2{white-space:nowrap;flex-shrink:0}
+.farmer-card-title>div:first-child{min-width:0;flex:1}
+.farmer-card-title p{margin:7px 0 0;color:#829087;font-size:11px}
+.farmer-card-title>a{color:#176047;font-size:10px;display:flex;align-items:center;gap:4px}
+.farmer-card-title>button{display:flex;align-items:center;gap:4px;border:0;background:none;color:#77847b;font-size:10px}
+.overview-chart{height:224px;margin-top:11px}
+.farmer-stock-prompt{height:300px;border-radius:12px;background:#176047;color:#fff;padding:24px;display:flex;flex-direction:column}
+.farmer-stock-prompt>span{font-size:9px;color:#c9d9c9}
+.farmer-stock-prompt h2{font-size:23px;line-height:1.35;margin:19px 0 10px}
+.farmer-stock-prompt p{max-width:300px;margin:0;color:#d9e8e1;font-size:12px;line-height:1.5}
+.farmer-stock-prompt>a{height:42px;margin-top:auto;border-radius:7px;background:#fff;color:#176047;display:flex;align-items:center;justify-content:center;gap:6px;font-size:11px;font-weight:700}
+.latest-inquiries-card{height:314px;margin-top:24px;padding:20px 22px 12px}
+.latest-inquiries-card .farmer-card-title{height:44px}
+.farmer-table-row{display:grid;grid-template-columns:2.3fr 1fr 1fr .95fr .72fr;align-items:center;min-height:62px;border-top:1px solid #e8ede8;color:#354239;text-decoration:none;font-size:11px}
+.farmer-table-row.table-labels{min-height:36px;border-top:0;border-bottom:1px solid #e8ede8;color:#77847b;font-size:9px}
+.farmer-buyer-product{display:flex;flex-direction:column;gap:5px}.farmer-buyer-product strong{font-size:11px}.farmer-buyer-product small{font-size:10px;color:#818c84}
+.farmer-status{display:inline-flex;align-items:center;justify-content:flex-start;min-width:72px;height:24px;padding:0 10px;border-radius:5px;background:#edf3ed;color:#176047;font-size:9px;font-weight:600;white-space:nowrap}
+.farmer-status.new{background:#fff1ce;color:#8d6816}.farmer-status.replied,.farmer-status.confirmed,.farmer-status.active{background:#e8f1e9;color:#176047}.farmer-status.declined{background:#fae9e6;color:#ae4d3e}.farmer-status.low-stock{background:#fff1ce;color:#8d6816}.farmer-status.out-of-stock{background:#fbe9e6;color:#ae4d3e}.farmer-status.draft{background:#f2f4f1;color:#62826c}
+.farmer-row-action{display:flex;align-items:center;gap:5px;color:#176047;font-size:10px}
+.farmer-product-controls{min-height:70px;border:1px solid #e1e7e1;border-radius:10px;background:#fff;display:flex;align-items:center;gap:24px;padding:11px 18px;margin:0 0 24px}
+.farmer-product-tabs{display:flex;align-items:center;gap:10px;flex:1}
+.farmer-product-tabs button{height:36px;border:0;background:none;border-radius:5px;padding:0 14px;color:#69766e;font-size:11px;white-space:nowrap}
+.farmer-product-tabs button span{margin-left:4px}.farmer-product-tabs button.active{background:#176047;color:#fff;font-weight:700}
+.farmer-product-search{height:42px;width:276px;border:1px solid #e0e7e1;border-radius:7px;background:#f8f9f6;display:flex;align-items:center;gap:8px;padding:0 12px;color:#829087}
+.farmer-product-search input,.farmer-inquiry-search input{border:0;outline:0;background:transparent;width:100%;font-size:11px}
+.farmer-filter{display:flex;align-items:center;gap:3px;color:#176047}
+.farmer-filter select{appearance:none;max-width:125px;border:0;background:transparent;color:#176047;font-size:11px;outline:0}
+.farmer-products-card{min-height:604px;padding:12px 22px 0}
+.farmer-products-row{min-height:81px;display:grid;grid-template-columns:2.2fr 1fr .8fr .88fr .95fr 38px;align-items:center;gap:10px;border-top:1px solid #e5ebe5;font-size:11px}
+.farmer-products-row.product-heading{min-height:44px;border-top:0;border-bottom:1px solid #e5ebe5;color:#748178;font-size:9px}
+.farmer-product-name{display:flex;align-items:center;gap:15px;min-width:0}
+.farmer-product-name img{width:54px;height:54px;border-radius:7px;object-fit:cover}
+.farmer-product-name div{display:flex;flex-direction:column;gap:7px;min-width:0}.farmer-product-name strong{font-size:12px}.farmer-product-name small{font-size:10px;color:#7e8981}
+.product-updated{color:#78847b}
+.farmer-product-action{position:relative;text-align:center}.farmer-product-action>button{border:0;background:none;color:#176047}
+.farmer-action-menu{position:absolute;z-index:15;right:0;top:30px;min-width:175px;padding:6px;border:1px solid #e0e7e1;border-radius:7px;background:#fff;box-shadow:0 8px 20px #1e352015}
+.farmer-action-menu button{display:block;width:100%;height:32px;border:0;background:#fff;text-align:left;padding:0 8px;font-size:10px;color:#415047}.farmer-action-menu button:hover{background:#f4f7f4}.farmer-action-menu button.danger{color:#ae4d3e}
+.farmer-products-footer{height:58px;display:flex;align-items:center;justify-content:space-between;color:#7d8981;font-size:10px}
+.farmer-products-footer div{display:flex;align-items:center;gap:11px}.farmer-products-footer button{border:0;background:none;color:#176047;font-size:10px}.farmer-products-footer button:disabled{color:#aab2ac}.farmer-products-footer .page-number{font-weight:700}
+.farmer-listing-tip{height:64px;margin-top:24px;border-radius:10px;background:#eaf2eb;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.farmer-listing-tip strong{font-size:12px;color:#176047}.farmer-listing-tip p{font-size:10px;color:#78847b;margin:5px 0 0}.farmer-listing-tip button{border:0;background:none;color:#176047;font-size:10px}
+.farmer-empty{min-height:390px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}.farmer-empty h2{font-size:20px}.farmer-empty p{font-size:12px;color:#7d8981;margin:0 0 20px}
+.farmer-add-page .farmer-page-heading{min-height:76px}.farmer-form-actions{display:flex;gap:12px;margin-top:5px}
+.farmer-add-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,.85fr);gap:24px;align-items:start}
+.farmer-form-main,.farmer-form-side{display:grid;gap:20px}
+.product-form-section{min-height:313px;padding:22px}
+.product-photos-section{min-height:210px;padding:20px 22px}
+.product-pricing-section{min-height:219px;padding:20px 22px}
+.farmer-form-main h2{font-size:16px;margin:0 0 20px;display:flex;align-items:center;gap:12px}
+.farmer-form-main h2 span{font-size:15px}
+.farmer-form-field{display:flex;flex-direction:column;gap:8px;margin-bottom:16px;font-size:10px;font-weight:600}
+.farmer-form-field input,.farmer-form-field select,.farmer-form-field textarea{width:100%;height:44px;padding:0 12px;border:1px solid #dfe6e0;border-radius:6px;background:#fff;color:#58665d;font-size:11px;font-weight:400;outline:0}
+.farmer-form-field input:focus,.farmer-form-field select:focus,.farmer-form-field textarea:focus{border-color:#6e9b7c;box-shadow:0 0 0 2px #17604713}
+.farmer-form-field textarea{height:58px;padding:11px;resize:vertical;line-height:1.45}
+.farmer-form-two,.farmer-form-three{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.farmer-form-three{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.farmer-form-field .farmer-field-error{margin-top:-4px}
+.farmer-field-error{color:#b84336;font-size:10px;font-weight:400}
+.product-photos-section>p{font-size:10px;color:#7f8b82;margin:-12px 0 15px}
+.farmer-photo-uploader{display:flex;align-items:center;gap:18px}
+.farmer-photo-preview{width:170px;height:106px;position:relative;border-radius:8px;overflow:hidden}
+.farmer-photo-preview>img{width:100%;height:100%;object-fit:cover}
+.farmer-photo-preview>button{position:absolute;right:7px;top:7px;width:24px;height:24px;border:0;border-radius:50%;background:#fff;color:#45534a;display:grid;place-items:center}
+.farmer-photo-preview>small{position:absolute;left:9px;bottom:8px;border-radius:4px;background:#fff;color:#176047;padding:5px 7px;font-size:9px}
+.farmer-photo-drop{height:106px;flex:1;border:1px solid #e0e7e1;border-radius:8px;background:#f7f8f5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#176047;position:relative;cursor:pointer}
+.farmer-photo-drop strong{font-size:11px}.farmer-photo-drop span{font-size:9px;color:#879188}.farmer-photo-drop input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.publish-checklist{min-height:318px;padding:23px}
+.publish-checklist h2,.pickup-card h2,.farmer-harvest-note h2{font-size:16px;margin:0}
+.publish-checklist>p{font-size:11px;color:#7e8981;line-height:1.5;margin:12px 0 18px}
+.publish-checklist>div{height:38px;display:flex;align-items:center;gap:12px;font-size:11px}.publish-checklist>div svg{color:#176047}
+.publish-checklist .pending-check{color:#7d8981}.publish-checklist>small{display:block;border-top:1px solid #e7ece7;margin-top:10px;padding-top:14px;color:#8b958e;font-size:9px}
+.pickup-card{min-height:247px;padding:22px}
+.pickup-card h2{margin-bottom:20px}.pickup-card .farmer-form-field{margin-bottom:13px}.pickup-card .farmer-form-field input{height:42px}
+.farmer-checkbox{display:flex;align-items:center;gap:7px;margin:12px 0;color:#516057;font-size:10px}.farmer-checkbox input{accent-color:#176047}
+.farmer-harvest-note{height:180px;border-radius:11px;background:#eaf2eb;padding:24px}
+.farmer-harvest-note h2{color:#176047}.farmer-harvest-note p{font-size:11px;line-height:1.5;color:#77847b;margin:15px 0}.farmer-harvest-note button{border:0;background:none;color:#176047;font-size:10px;font-weight:700;padding:0}
+.farmer-cancel-link{justify-self:start;margin:-8px 0 8px;border:0;background:none;color:#647269;font-size:11px}
+.farmer-save-message{position:fixed;z-index:55;right:30px;top:95px;display:flex;gap:8px;align-items:center;border:1px solid #dfe8df;border-radius:7px;background:#fff;color:#176047;padding:12px 16px;font-size:11px;box-shadow:0 8px 22px #1e352012}
+.farmer-inquiry-heading{min-height:78px}.awaiting-badge{align-self:flex-start;margin-top:16px;background:#fff1ce;color:#8d6816;border-radius:5px;padding:7px 12px;font-size:10px}
+.farmer-inquiry-controls{height:66px;border:1px solid #e0e7e1;border-radius:10px;background:#fff;display:flex;align-items:center;padding:9px 18px;gap:20px;margin-bottom:24px}
+.farmer-inquiry-tabs{display:flex;align-items:center;gap:10px;flex:1}.farmer-inquiry-tabs button{height:38px;border:0;border-radius:5px;background:none;padding:0 13px;color:#67746c;font-size:11px;white-space:nowrap}
+.farmer-inquiry-tabs button.active{background:#176047;color:#fff;font-weight:700}.farmer-inquiry-tabs button span{margin-left:5px}
+.farmer-inquiry-search{width:220px;display:flex;align-items:center;gap:8px;color:#78857c}.farmer-inquiry-filter{display:flex;align-items:center;gap:5px;border:0;background:none;color:#176047;font-size:11px}
+.inquiry-filter-wrap{position:relative}.farmer-inquiry-filter-menu{position:absolute;z-index:16;right:0;top:24px;width:155px;border:1px solid #e0e7e1;border-radius:7px;background:#fff;padding:6px;box-shadow:0 8px 20px #1e352015}.farmer-inquiry-filter-menu button{display:block;width:100%;height:31px;border:0;border-radius:4px;background:#fff;text-align:left;padding:0 8px;color:#536159;font-size:10px}.farmer-inquiry-filter-menu button:hover{background:#f2f6f2}
+.farmer-inquiries-layout{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(390px,.72fr);gap:24px;align-items:stretch}
+.inquiry-list-card{min-height:696px;padding:22px 22px 12px;display:flex;flex-direction:column}
+.farmer-inquiry-list-head{height:64px}.farmer-inquiry-list-head h2{font-size:17px;margin:0}.farmer-inquiry-list-head p{font-size:10px;color:#849087;margin:8px 0}
+.farmer-inquiry-list{flex:1}.farmer-inquiry-item{width:100%;height:88px;border:0;border-bottom:1px solid #e5ebe5;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 8px;text-align:left;color:#26332b}
+.farmer-inquiry-item.selected{height:82px;border-radius:8px;border-bottom:0;background:#eaf2eb;margin-bottom:6px}
+.farmer-inquiry-item>span{display:flex;flex-direction:column;gap:6px}.farmer-inquiry-item strong{font-size:12px}.farmer-inquiry-item small,.farmer-inquiry-item time{font-size:10px;color:#738078}.farmer-inquiry-item .farmer-status{min-width:110px}
+.farmer-inquiry-list-footer{height:45px;display:flex;align-items:flex-end;justify-content:space-between;color:#7e8981;font-size:10px}
+.farmer-inquiry-list-footer div{display:flex;align-items:center;gap:7px}.farmer-inquiry-list-footer button{border:0;background:none;color:#176047;font-size:10px}.farmer-inquiry-list-footer button:disabled{color:#9ba59d}.farmer-inquiry-list-footer button.current{font-weight:700}
+.farmer-empty-inquiries{padding:30px;text-align:center;color:#7d8981;font-size:11px}
+.inquiry-detail-card{min-height:696px;padding:18px 22px;display:flex;flex-direction:column}
+.inquiry-detail-top{display:flex;align-items:center;justify-content:space-between;height:32px;color:#718077;font-size:9px}.inquiry-detail-card>h2{font-size:21px;margin:12px 0 5px}.buyer-location{font-size:11px;color:#748178;margin:0 0 18px}
+.inquiry-product-summary{height:82px;border-top:1px solid #e3e9e3;border-bottom:1px solid #e3e9e3;display:flex;align-items:center;gap:15px}
+.inquiry-product-summary img{width:68px;height:62px;border-radius:7px;object-fit:cover}.inquiry-product-summary div{display:flex;flex-direction:column;gap:8px}.inquiry-product-summary strong{font-size:12px}.inquiry-product-summary small{font-size:10px;color:#7b877e}
+.inquiry-value{height:62px;border-bottom:1px solid #e3e9e3;display:flex;align-items:center;justify-content:space-between}.inquiry-value span{color:#77837b;font-size:10px}.inquiry-value strong{color:#176047;font-size:19px}
+.buyer-message-block{padding:19px 0 14px;border-bottom:1px solid #e3e9e3}.buyer-message-block>span{font-size:9px;color:#748178}.buyer-message-block p{font-size:11px;line-height:1.5;margin:12px 0 13px}.buyer-message-block small{color:#859087;font-size:9px}
+.farmer-reply-label{font-size:10px;font-weight:700;margin:14px 0 9px}.inquiry-detail-card>textarea{height:103px;padding:11px;border:1px solid #dfe6e0;border-radius:7px;background:#f7f8f5;resize:vertical;font-size:10px;line-height:1.45;outline:0}
+.farmer-reply-success{display:flex;align-items:center;gap:5px;color:#176047;font-size:10px;margin:6px 0 0}
+.farmer-inquiry-actions{display:flex;gap:8px;margin-top:auto;padding-top:12px}.farmer-inquiry-actions button{flex:1;height:43px}.farmer-inquiry-actions .send-reply{flex:1.3}.farmer-inquiry-safety{font-size:9px;color:#77837a;margin:12px 0 0}
+.farmer-period-bar{height:58px;border:1px solid #e1e7e1;border-radius:10px;background:#fff;margin:0 0 20px;padding:0 18px;display:flex;align-items:center;gap:34px}
+.farmer-period-bar>span:first-child{font-size:9px;color:#69766d}.farmer-period-bar label{display:flex;align-items:center;gap:4px;color:#176047}.farmer-period-bar select{appearance:none;border:0;background:none;color:#176047;font-size:10px;font-weight:600;outline:0}.period-dates{margin-left:auto;color:#77847b;font-size:10px}
+.farmer-performance-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:24px}
+.farmer-performance-stat{height:116px;border:1px solid #e0e7e1;border-radius:11px;background:#fff;padding:17px 19px;display:flex;flex-direction:column}
+.farmer-performance-stat span{font-size:11px;color:#718078}.farmer-performance-stat strong{font-size:27px;margin-top:9px;line-height:1}.farmer-performance-stat small{width:max-content;border-radius:4px;background:#eaf2eb;color:#176047;font-size:9px;padding:5px 8px;margin-top:auto}
+.farmer-performance-charts{display:grid;grid-template-columns:minmax(0,1.88fr) minmax(290px,.96fr);gap:24px}
+.performance-chart-card,.buyer-interest-card{height:288px;padding:20px 22px}
+.performance-chart-card .farmer-card-title{height:32px;align-items:center}
+.chart-switcher{display:flex;align-items:center;gap:20px}.chart-switcher button{border:0;background:none;color:#718078;font-size:10px}.chart-switcher button.active{color:#176047;font-weight:700}
+.performance-chart{height:215px}
+.buyer-interest-card h2{font-size:15px;margin:1px 0 18px}.interest-row{margin:16px 0}.interest-row>div{display:flex;justify-content:space-between;font-size:10px;margin-bottom:8px}.interest-row b{font-size:10px}.interest-row i{height:6px;display:block;border-radius:4px;background:#f0f3ef}.interest-row i span{display:block;height:100%;border-radius:4px;background:#86ac8c}
+.interest-row:nth-of-type(5) i span{background:#f0c64f}
+.top-products-card{margin-top:24px;min-height:257px;padding:20px 22px 10px}.top-products-card>h2{font-size:16px;margin:0 0 14px}
+.performance-table-row{min-height:59px;border-top:1px solid #e6ebe6;display:grid;grid-template-columns:2.2fr .65fr .7fr .8fr .65fr;align-items:center;font-size:11px}
+.performance-table-row.table-labels{min-height:35px;border-top:0;border-bottom:1px solid #e6ebe6;color:#78847b;font-size:9px}.performance-table-row strong{font-size:11px}.performance-table-row b{color:#176047;font-size:10px}
+.farmer-modal-backdrop{position:fixed;z-index:90;inset:0;background:#192a1d66;display:grid;place-items:center;padding:20px}
+.farmer-modal{position:relative;width:min(440px,100%);border-radius:11px;background:#fff;padding:25px;box-shadow:0 16px 55px #14271a33}
+.farmer-modal h2{font-size:18px;margin:0 0 8px}.farmer-modal p{font-size:12px;color:#768279;line-height:1.5}.farmer-modal textarea{width:100%;height:95px;margin:10px 0 14px;padding:11px;border:1px solid #dfe6e0;border-radius:7px;resize:vertical;font-size:11px}
+.farmer-modal-close{position:absolute;right:13px;top:13px;border:0;background:none;color:#647168}.farmer-modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}.farmer-modal-actions button{min-width:120px}.farmer-modal>.farmer-primary{width:100%}
+.farmer-page-loading{min-height:320px;display:grid;place-items:center;color:#718078;font-size:12px}
+@media(max-width:1350px) and (min-width:1181px){
+  .farmer-header{grid-template-columns:240px minmax(0,1fr) auto;padding-right:24px;padding-left:28px}
+  .farmer-search{width:280px}
+  .farmer-header-actions{gap:12px}
+  .farmer-header-actions .farmer-user-menu{margin-left:12px}
+}
+@media(max-width:1180px){
+  .farmer-sidebar{width:190px}.farmer-main{margin-left:190px}.farmer-content{padding:28px 24px}
+  .farmer-header{grid-template-columns:230px 1fr auto;padding-left:28px}.farmer-header-actions{gap:12px}.farmer-header-actions .farmer-user-menu{margin-left:10px}
+  .farmer-page{max-width:none}.farmer-overview-stats,.farmer-performance-stats{gap:14px}.farmer-product-controls{gap:12px}.farmer-product-tabs{gap:3px}.farmer-product-tabs button{padding:0 9px}
+  .farmer-inquiries-layout{grid-template-columns:minmax(0,1fr) minmax(360px,.9fr);gap:16px}
+}
+@media(max-width:900px){
+  .farmer-sidebar{width:72px}.farmer-brand img{width:58px}.farmer-nav-label,.farmer-nav-link span,.farmer-sidebar-bottom{display:none}.farmer-nav{padding:12px 9px}.farmer-nav-link{justify-content:center;padding:0}
+  .farmer-main{margin-left:72px}.farmer-header{height:68px;grid-template-columns:145px 1fr auto;padding:0 18px}.farmer-search{width:220px}.farmer-header-actions{gap:8px}.farmer-header-actions button{font-size:10px}.farmer-content{padding:24px 18px}
+  .farmer-overview-stats,.farmer-performance-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.farmer-overview-middle,.farmer-performance-charts{grid-template-columns:1fr}
+  .farmer-stock-prompt{height:220px}.farmer-inquiries-layout{grid-template-columns:1fr}.inquiry-list-card{min-height:590px}.inquiry-detail-card{min-height:600px}
+  .farmer-add-layout{grid-template-columns:1fr}.farmer-form-side{grid-template-columns:repeat(2,minmax(0,1fr))}.farmer-harvest-note{grid-column:1/-1}
+  .farmer-product-controls{flex-wrap:wrap;height:auto}.farmer-product-tabs{flex-basis:100%;overflow-x:auto}.farmer-product-search{flex:1}
+}
+@media(max-width:620px){
+  .farmer-sidebar{width:58px}.farmer-main{margin-left:58px}.farmer-brand{height:65px}.farmer-brand img{width:48px}.farmer-header{grid-template-columns:1fr auto;height:62px;padding:0 12px}.farmer-workspace-name{font-size:10px}.farmer-search{display:none}.farmer-header-actions{gap:8px}.farmer-header-actions button{font-size:9px}.farmer-header-actions button:nth-child(2),.farmer-header-actions button:nth-child(3){display:none}.farmer-header-actions .farmer-user-menu{margin-left:0}
+  .farmer-content{padding:20px 12px}.farmer-page-heading{min-height:80px}.farmer-page-heading h1{font-size:23px}.farmer-page-heading p{font-size:10px;max-width:240px}.farmer-page-heading>.farmer-primary{min-width:0;padding:0 10px;font-size:9px;height:38px}
+  .farmer-overview-stats,.farmer-performance-stats{gap:9px}.farmer-stat{height:100px;padding:12px}.farmer-stat strong{font-size:21px}.farmer-stat>span{font-size:10px;margin-bottom:8px}.farmer-stat small{font-size:8px;margin-top:8px}
+  .views-card{height:260px;padding:14px}.overview-chart{height:192px}.farmer-stock-prompt{height:210px;padding:18px}.farmer-stock-prompt h2{font-size:20px}
+  .latest-inquiries-card{overflow-x:auto;padding:14px;min-height:300px}.overview-inquiry-table{min-width:620px}.farmer-card-title h2{font-size:14px}
+  .farmer-product-controls{padding:9px;gap:8px}.farmer-product-tabs button{font-size:9px;padding:0 8px}.farmer-product-search{width:100%;flex-basis:100%}.farmer-filter{margin-left:auto}
+  .farmer-products-card{overflow-x:auto;padding:10px 12px 0}.farmer-products-table{min-width:760px}.farmer-products-row{min-height:70px;grid-template-columns:2fr 1fr .8fr .9fr .9fr 30px}
+  .farmer-listing-tip{height:auto;min-height:70px;padding:10px;gap:8px}.farmer-listing-tip p{font-size:9px}.farmer-listing-tip button{font-size:9px;white-space:nowrap}
+  .farmer-add-page .farmer-page-heading{gap:8px}.farmer-form-actions{gap:5px}.farmer-form-actions button{height:36px;padding:0 8px;font-size:9px}.farmer-add-layout{gap:12px}.farmer-form-main,.farmer-form-side{gap:12px}
+  .product-form-section,.product-photos-section,.product-pricing-section,.publish-checklist,.pickup-card{padding:14px;min-height:0}.farmer-form-two,.farmer-form-three{gap:8px;grid-template-columns:1fr 1fr}.farmer-form-three .farmer-form-field:first-child{grid-column:1}.farmer-photo-uploader{flex-wrap:wrap;gap:9px}.farmer-photo-preview{width:110px;height:85px}.farmer-photo-drop{flex-basis:100%;height:90px}
+  .farmer-form-side{grid-template-columns:1fr}.farmer-harvest-note{grid-column:auto}
+  .farmer-inquiry-controls{height:auto;flex-wrap:wrap;padding:9px;gap:5px}.farmer-inquiry-tabs{flex-basis:100%;overflow-x:auto}.farmer-inquiry-tabs button{font-size:9px;padding:0 8px}.farmer-inquiry-search{flex:1}.farmer-inquiry-list-card{padding:14px;min-height:550px}.farmer-inquiry-item{padding:0 3px}.farmer-inquiry-item .farmer-status{min-width:68px}.inquiry-detail-card{padding:14px;min-height:650px}.farmer-inquiry-actions{flex-wrap:wrap}.farmer-inquiry-actions button{min-width:30%}
+  .farmer-period-bar{padding:0 10px;gap:10px}.farmer-period-bar>span:first-child{font-size:7px}.period-dates{font-size:8px}
+  .performance-chart-card,.buyer-interest-card{padding:14px;height:260px}.performance-chart-card .farmer-card-title{height:auto;display:flex;flex-direction:column;align-items:flex-start;gap:8px}.chart-switcher{width:100%;gap:16px}.performance-chart{height:190px}.top-products-card{overflow-x:auto;padding:14px}.farmer-performance-table{min-width:550px}
+}
+
+.farm-profile-heading{min-height:96px;align-items:flex-start}
+.farm-profile-heading .farmer-breadcrumb{margin-bottom:13px}
+.farm-profile-heading h1{font-size:30px}
+.farm-profile-heading-actions{display:flex;align-items:center;gap:16px;margin-top:3px}
+.farm-profile-heading-actions .farmer-primary,.farm-profile-heading-actions .farmer-secondary{height:43px;min-width:137px}
+.farm-profile-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(300px,1fr);gap:24px;align-items:start}
+.farmer-main .farm-profile-page .farmer-card{height:auto}
+.farm-profile-form-column,.farm-profile-preview-column{display:grid;gap:20px}
+.farm-info-card,.farm-contact-card{padding:21px 23px}
+.farm-section-title{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:20px}
+.farm-section-title h2{font-size:16px;margin:0;font-weight:700}
+.farm-section-title p{font-size:10px;color:#7e8981;margin:7px 0 0}
+.farm-section-title>svg{color:#176047}
+.farm-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+.farm-info-card .farmer-form-field{margin-bottom:17px}
+.farm-info-card .farmer-form-field input,.farm-info-card .farmer-form-field select,.farm-contact-card .farmer-form-field input{height:44px}
+.farm-info-card .farmer-form-field textarea{height:91px}
+.farm-info-card .farm-about-field{grid-column:1/-1;margin-bottom:0}
+.farm-info-card .farm-about-field textarea{resize:none}
+.farm-about-count{font-size:9px;color:#768279;font-weight:400;margin-top:0}
+.farm-contact-card .farm-section-title{margin-bottom:18px}
+.farm-contact-card .farmer-form-field{margin-bottom:18px}
+.farm-contact-toggle{display:flex;align-items:center;gap:6px;color:#176047;font-size:10px;font-weight:600}
+.farm-contact-toggle input{width:13px;height:13px;margin:0;accent-color:#176047}
+.farm-verified-note{min-height:126px;border:1px solid #dfe8df;border-radius:12px;background:#eaf2eb;padding:19px 22px;display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.farm-verified-copy{display:flex;align-items:flex-start;gap:11px;color:#176047}
+.farm-verified-copy>svg{flex:none;margin-top:3px}
+.farm-verified-copy div{display:flex;flex-direction:column;gap:10px}
+.farm-verified-copy strong{font-size:15px}
+.farm-verified-copy span,.farm-verified-copy small{color:#748178;font-size:10px}
+.farm-status-chip{height:24px;min-width:140px;border-radius:5px;background:#fff;color:#176047;padding:0 10px;display:inline-flex;align-items:center;justify-content:center;gap:5px;font-size:9px;font-weight:700;white-space:nowrap}
+.farm-preview-card{overflow:hidden}
+.farm-preview-cover{height:164px;position:relative;background:#eaf2eb}
+.farm-preview-cover>img{width:100%;height:100%;object-fit:cover;object-position:right center}
+.farm-image-edit{position:absolute;right:11px;top:11px;display:flex;align-items:center;gap:6px;border-radius:5px;background:#fff;color:#176047;padding:7px 10px;font-size:9px;font-weight:700;cursor:pointer}
+.farm-image-edit input,.farm-photo-upload input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.farm-image-remove{position:absolute;width:27px;height:27px;border:0;border-radius:5px;background:#fff;color:#9d4c40;display:grid;place-items:center;cursor:pointer;opacity:0;transition:opacity .15s}
+.farm-preview-cover:hover .farm-image-remove,.farm-preview-cover:focus-within .farm-image-remove,.farm-avatar-wrap:hover .farm-image-remove,.farm-avatar-wrap:focus-within .farm-image-remove{opacity:1}
+.cover-remove{right:12px;top:48px}
+.farm-avatar-wrap .farm-image-remove{right:-2px;bottom:-2px}
+.farm-preview-details{position:relative;padding:0 23px 20px}
+.farm-avatar-wrap{width:80px;height:80px;margin-top:-40px;position:relative;border:4px solid #fff;border-radius:50%;overflow:hidden;background:#eaf2eb}
+.farm-avatar-wrap img{width:100%;height:100%;object-fit:cover}
+.farm-preview-verified{position:absolute;right:0;top:20px;height:26px;min-width:99px;border-radius:5px;background:#eaf2eb;color:#176047;display:flex;align-items:center;justify-content:center;gap:4px;font-size:9px;font-weight:700}
+.farm-preview-details h2{font-size:21px;margin:20px 0 8px;line-height:1.2}
+.farm-preview-details>p{font-size:10px;color:#738078;margin:0 0 27px}
+.farm-preview-location{display:flex;align-items:center;gap:4px;font-size:10px;color:#718078;margin-top:-19px}
+.farm-preview-about{display:flex;flex-direction:column;gap:12px;margin:28px 0 20px}
+.farm-preview-about strong{color:#176047;font-size:12px}
+.farm-preview-about span{max-width:260px;color:#768279;font-size:10px;line-height:1.55}
+.farm-preview-meta{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #e4e9e4;padding:22px 0 20px;color:#718078;font-size:9px}
+.farm-preview-meta span{display:flex;flex-direction:column;gap:8px}
+.farm-preview-meta strong{font-size:23px;line-height:1;color:#26332b}
+.farm-public-link{color:#718078;font-size:8px;font-weight:700;text-decoration:none}
+.farm-photo-card{padding:20px 22px}
+.farm-photo-card .farm-section-title{margin-bottom:20px}
+.farm-photo-upload{height:43px;border:1px solid #dfe6e0;border-radius:7px;background:#fff;color:#176047;display:flex;align-items:center;justify-content:center;gap:6px;margin-bottom:11px;position:relative;cursor:pointer}
+.farm-photo-upload strong{font-size:10px}
+.farm-photo-recommendation{display:block;color:#768279;font-size:9px;margin-top:18px}
+.farm-image-error{margin:0 0 12px;color:#b84336;font-size:11px}
+@media(max-width:900px){
+  .farm-profile-layout{grid-template-columns:1fr;gap:16px}
+  .farm-profile-heading-actions{gap:7px}.farm-profile-heading-actions .farmer-primary,.farm-profile-heading-actions .farmer-secondary{min-width:0;padding:0 11px}
+  .farm-verified-note{padding:15px}
+}
+@media(max-width:620px){
+  .farm-profile-heading{min-height:110px;gap:9px}
+  .farm-profile-heading h1{font-size:22px}
+  .farm-profile-heading-actions{flex-direction:column;align-items:stretch;gap:6px;margin-top:0}
+  .farm-profile-heading-actions .farmer-primary,.farm-profile-heading-actions .farmer-secondary{height:36px;font-size:8px;padding:0 7px;white-space:nowrap}
+  .farm-profile-heading-actions svg{display:none}
+  .farm-profile-layout{grid-template-columns:1fr;gap:12px}
+  .farm-profile-form-column,.farm-profile-preview-column{gap:12px}
+  .farm-info-card,.farm-contact-card,.farm-photo-card{padding:15px}
+  .farm-form-grid{grid-template-columns:1fr;column-gap:0}
+  .farm-info-card .farmer-form-field{font-size:9px}
+  .farm-verified-note{min-height:110px;padding:13px;gap:5px}
+  .farm-verified-copy strong{font-size:12px}.farm-verified-copy span,.farm-verified-copy small{font-size:8px}
+  .farm-status-chip{min-width:80px;font-size:7px;padding:0 5px}
+  .farm-preview-cover{height:140px}
+}

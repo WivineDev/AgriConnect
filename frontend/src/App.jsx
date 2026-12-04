@@ -3,4 +3,8 @@ import MainLayout from './components/layout/MainLayout';
 import Marketplace from './pages/public/Marketplace';
 import ExploreProducts from './pages/public/ExploreProducts';
 import ProductDetail from './pages/public/ProductDetail';
-export default function App(){return <BrowserRouter><MainLayout><Routes><Route path="/" element={<Marketplace/>}/><Route path="/products" element={<ExploreProducts/>}/><Route path="/products/:id" element={<ProductDetail/>}/><Route path="*" element={<Navigate to="/" replace/>}/></Routes></MainLayout></BrowserRouter>}
+import FarmerStorefront from './pages/public/FarmerStorefront';
+import SignIn from './pages/public/SignIn';
+import Register from './pages/public/Register';
+import ForgotPassword from './pages/public/ForgotPassword';
+export default function App(){return <BrowserRouter><Routes><Route element={<MainLayout><Marketplace/></MainLayout>} path="/"/><Route element={<MainLayout><ExploreProducts/></MainLayout>} path="/products"/><Route element={<MainLayout><ProductDetail/></MainLayout>} path="/products/:id"/><Route path="/farmers/:id" element={<FarmerStorefront/>}/><Route path="/login" element={<SignIn/>}/><Route path="/register" element={<Register/>}/><Route path="/forgot-password" element={<ForgotPassword/>}/><Route path="*" element={<Navigate to="/" replace/>}/></Routes></BrowserRouter>}
