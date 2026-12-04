@@ -1,75 +1,49 @@
-# React + TypeScript + Vite
+# AgriConnect Rwanda frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React, TypeScript and Vite frontend for the public marketplace and buyer, farmer, and administration workspaces.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```sh
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Create a production build with `npm run build`, check types with `npx tsc -b`, or preview a production build with `npm run preview`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Use the **All pages** link in the public, Buyer, Farmer, or Admin navigation to open the route directory. It links directly to the implemented marketplace pages and all three workspaces.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Public marketplace
 
-```
+- `/` — Marketplace home
+- `/products` — Browse products
+- `/products/fresh-tomatoes` — Product detail and inquiry entry point
+- `/farmers/marie-uwase` — Public farmer storefront
+- `/login`, `/register`, `/forgot-password` — Frontend authentication previews
+
+## Farmer workspace
+
+- `/farmer/dashboard` — Farmer overview
+- `/farmer/products` — Manage products
+- `/farmer/products/add` — Add or edit a product
+- `/farmer/inquiries` — Review and respond to buyer inquiries
+- `/farmer/performance` — Performance metrics and charts
+- `/farmer/profile` — Edit the farm information and public profile preview
+
+## Administration workspace
+
+- `/admin/dashboard` — Platform overview and moderation activity
+- `/admin/users` — Search, filter, invite, edit, and manage local sample users
+- `/admin/farmer-verification` — Review local farmer applications and documents
+- `/admin/product-moderation` — Review local product listings
+- `/admin/categories` — Create, edit, sort, show, hide, and remove marketplace categories
+- `/admin/reports-safety` — Review, filter, resolve, and dismiss local safety reports
+- `/admin/settings` — Configure local platform, notification, and regional preferences
+
+## Buyer inquiry and design system
+
+- `/buyer/inquiries/new` — Send an inquiry about a marketplace product; inquiries appear in `/buyer/inquiries`
+- `/design-system` — Interactive component, color, typography, and state showcase
+- `/pages` — Central directory for all public pages and workspaces
+
+Product, inquiry, farm profile, category, report, and platform setting changes are managed in React context for the current browser session. Admin users, verification applications, and moderation listings are also local demonstration data. Image selections remain in the browser; no backend, remote upload, or real administrative operation is used.

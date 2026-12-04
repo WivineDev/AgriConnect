@@ -17,11 +17,12 @@ export default function Header() {
           <NavLink to="/" end onClick={() => setOpen(false)}>Marketplace</NavLink>
           <NavLink to="/products" onClick={() => setOpen(false)}>Find farmers</NavLink>
           <NavLink to="/products" onClick={() => setOpen(false)}>How it works</NavLink>
+          <NavLink to="/pages" onClick={() => setOpen(false)}>All pages</NavLink>
         </nav>
         <div className="header-actions">
           <button className="language-button">EN <ChevronDown size={13} /></button>
-          <button className="login-button">Log In</button>
-          <button className="join-button">Join AgriConnect</button>
+          <Link className="login-button" to="/login">Log In</Link>
+          <Link className="join-button" to="/register">Join AgriConnect</Link>
         </div>
       </div>
     </header>
