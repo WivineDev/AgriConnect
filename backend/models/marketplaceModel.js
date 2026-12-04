@@ -26,6 +26,7 @@ function mapProduct(product) {
     categoryId: product.category_id,
     category: product.categories.category_name,
     price: product.price,
+    currency: 'RWF',
     unitOfMeasurement: product.unit_of_measurement,
     availableQuantity: product.available_quantity,
     availabilityStatus: product.availability_status,
@@ -40,7 +41,11 @@ function mapProduct(product) {
   };
 }
 
-function publicProductWhere({ search, categoryId, district }) {
+function publicProductWhere({ search, categoryId, district, minPrice, maxPrice }) {
+  const price = {
+    ...(minPrice !== undefined ? { gte: minPrice } : {}),
+    ...(maxPrice !== undefined ? { lte: maxPrice } : {}),
+  };
   return {
     archived_at: null,
     availability_status: 'available',
@@ -49,11 +54,12 @@ function publicProductWhere({ search, categoryId, district }) {
     ...(search ? { product_name: { contains: search } } : {}),
     ...(categoryId ? { category_id: categoryId } : {}),
     ...(district ? { villages: { cells: { sectors: { districts: { district_name: district } } } } } : {}),
+    ...(Object.keys(price).length ? { price } : {}),
   };
 }
 
-async function listProducts({ search, categoryId, district, limit, offset }) {
-  const where = publicProductWhere({ search, categoryId, district });
+async function listProducts({ search, categoryId, district, minPrice, maxPrice, limit, offset }) {
+  const where = publicProductWhere({ search, categoryId, district, minPrice, maxPrice });
   const [total, rows] = await Promise.all([
     prisma.products.count({ where }),
     prisma.products.findMany({

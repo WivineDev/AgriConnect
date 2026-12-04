@@ -42,7 +42,7 @@ const userInclude = {
 
 const listUsers = asyncHandler(async (req, res) => {
   const status = req.query.status?.toLowerCase();
-  const role = req.query.role?.toUpperCase();
+  const role = (res.locals.adminUserRoleFilter || req.query.role)?.toUpperCase();
   if (status && !['active', 'suspended', 'inactive'].includes(status)) {
     return res.status(400).json({ success: false, message: 'status must be active, suspended, or inactive' });
   }

@@ -164,6 +164,7 @@ function mapProduct(product) {
     categoryId: product.category_id,
     category: product.categories.category_name,
     price: product.price,
+    currency: 'RWF',
     unitOfMeasurement: product.unit_of_measurement,
     availableQuantity: product.available_quantity,
     availabilityStatus: product.availability_status,

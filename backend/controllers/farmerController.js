@@ -25,6 +25,9 @@ function parseDecimal(value, label, required = true) {
 }
 
 function validateProduct(body, partial = false) {
+  if (body.currency !== undefined && (typeof body.currency !== 'string' || body.currency.trim().toUpperCase() !== 'RWF')) {
+    throw Object.assign(new Error('currency must be RWF'), { status: 400 });
+  }
   const data = {};
   const fields = [
     ['name', 'productName', (value) => typeof value === 'string' && value.trim().length >= 2 && value.trim().length <= 150],
@@ -217,6 +220,9 @@ const updateProduct = asyncHandler(async (req, res) => {
 const updateStock = asyncHandler(async (req, res) => {
   const id = userIdFromParam(req.params.productId);
   if (!id) return res.status(400).json({ success: false, message: 'Invalid product ID' });
+  if (req.body?.currency !== undefined && (typeof req.body.currency !== 'string' || req.body.currency.trim().toUpperCase() !== 'RWF')) {
+    return res.status(400).json({ success: false, message: 'currency must be RWF' });
+  }
   const quantity = parseDecimal(req.body?.quantity, 'quantity');
   const price = parseDecimal(req.body?.price, 'price', false);
   if (price !== undefined && price <= 0) return res.status(400).json({ success: false, message: 'price must be greater than zero' });

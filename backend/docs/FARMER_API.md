@@ -35,7 +35,7 @@ Farmer registration normally creates the profile automatically. The `POST /api/f
 | PATCH | `/api/farmer/products/:productId/stock` | Change `quantity`; optional `price`; zero stock marks unavailable |
 | DELETE | `/api/farmer/products/:productId` | Archive the owned product, preserving inquiry history |
 
-Create/update product fields: `productName`, `categoryId`, optional `description`, `price`, `unitOfMeasurement`, `quantity`, `availabilityStatus`, `district`, and `generalLocation`. Product location must match a configured district and village. The seeded local demo values are `Demo District` and `Demo Village`.
+Create/update product fields: `productName`, `categoryId`, optional `description`, `price`, `unitOfMeasurement`, `quantity`, `availabilityStatus`, `district`, and `generalLocation`. Product location must match a configured district and village. The seeded local demo values are `Demo District` and `Demo Village`. Prices are interpreted as Rwandan francs (RWF); responses include `currency: "RWF"`. The database stores the numeric price in its existing decimal column, so no schema change is needed. If a request includes `currency`, it must be `RWF`.
 
 Bulk product creation accepts the same product fields inside a `products` array. Send a JSON body (bulk uploads do not include image files). The request is limited to 50 products and is atomic: if any product is invalid or references an unknown category or location, none of the products are created.
 
@@ -74,6 +74,7 @@ Example JSON for creating a product without an image:
   "categoryId": 1,
   "description": "Freshly harvested beans",
   "price": 1800,
+  "currency": "RWF",
   "unitOfMeasurement": "kg",
   "quantity": 40,
   "district": "Demo District",
@@ -104,4 +105,4 @@ Inquiry decisions record communication only; they do not process payments or arr
 
 ## Buyer marketplace
 
-Buyer-authenticated routes under `/api/marketplace` read the same product rows, so stock and archive changes from the farmer API are reflected in listings. Buyers can list/view available products and submit or track inquiries. Archived listings are hidden from buyers while inquiry history remains available.
+Buyer-authenticated routes under `/api/marketplace` read the same product rows, so stock and archive changes from the farmer API are reflected in listings. Buyers can list/view available products and submit or track inquiries. Archived listings are hidden from buyers while inquiry history remains available. See [Buyer product search and filtering](BUYER_SEARCH.md) for search filters, validation, and pagination.
