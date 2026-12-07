@@ -5,6 +5,9 @@ function asyncHandler(handler) {
 }
 
 function parseId(value, label) {
+  if (typeof value !== 'string' || !/^[1-9]\d*$/.test(value)) {
+    throw Object.assign(new Error(`${label} must be a positive integer`), { status: 400 });
+  }
   const id = Number(value);
   if (!Number.isSafeInteger(id) || id < 1) throw Object.assign(new Error(`${label} must be a positive integer`), { status: 400 });
   return id;
@@ -17,13 +20,58 @@ function pageParams(query) {
   };
 }
 
+function invalidQuery(message) {
+  return Object.assign(new Error(message), { status: 400 });
+}
+
+function optionalText(value, name, maxLength) {
+  if (value === undefined) return null;
+  if (typeof value !== 'string') throw invalidQuery(`${name} must be a single text value`);
+  const normalized = value.trim();
+  if (normalized.length > maxLength) throw invalidQuery(`${name} must be at most ${maxLength} characters`);
+  return normalized || null;
+}
+
+function optionalPrice(value, name) {
+  if (value === undefined) return undefined;
+  if (typeof value !== 'string' || !/^\d+(?:\.\d{1,2})?$/.test(value)) {
+    throw invalidQuery(`${name} must be a non-negative amount with at most 2 decimal places in RWF`);
+  }
+  const amount = Number(value);
+  if (!Number.isFinite(amount) || amount > 9999999999.99) {
+    throw invalidQuery(`${name} exceeds the supported price range`);
+  }
+  return amount;
+}
+
+function productPageParams(query) {
+  const rawLimit = query.limit === undefined ? '20' : query.limit;
+  const rawOffset = query.offset === undefined ? '0' : query.offset;
+  if (typeof rawLimit !== 'string' || !/^\d+$/.test(rawLimit)) throw invalidQuery('limit must be an integer from 1 to 100');
+  if (typeof rawOffset !== 'string' || !/^\d+$/.test(rawOffset)) throw invalidQuery('offset must be a non-negative integer');
+  const limit = Number(rawLimit);
+  const offset = Number(rawOffset);
+  if (!Number.isSafeInteger(limit) || limit < 1 || limit > 100) throw invalidQuery('limit must be an integer from 1 to 100');
+  if (!Number.isSafeInteger(offset)) throw invalidQuery('offset must be a non-negative integer');
+  return { limit, offset };
+}
+
 const listProducts = asyncHandler(async (req, res) => {
-  const categoryId = req.query.categoryId ? parseId(req.query.categoryId, 'categoryId') : null;
+  const categoryId = req.query.categoryId === undefined ? null : parseId(req.query.categoryId, 'categoryId');
+  const search = optionalText(req.query.search, 'search', 150);
+  const district = optionalText(req.query.district, 'district', 100);
+  const minPrice = optionalPrice(req.query.minPrice, 'minPrice');
+  const maxPrice = optionalPrice(req.query.maxPrice, 'maxPrice');
+  if (minPrice !== undefined && maxPrice !== undefined && minPrice > maxPrice) {
+    throw invalidQuery('minPrice cannot be greater than maxPrice');
+  }
   const data = await marketplace.listProducts({
-    search: typeof req.query.search === 'string' ? req.query.search.trim().slice(0, 150) : null,
+    search,
     categoryId,
-    district: typeof req.query.district === 'string' ? req.query.district.trim().slice(0, 100) : null,
-    ...pageParams(req.query),
+    district,
+    minPrice,
+    maxPrice,
+    ...productPageParams(req.query),
   });
   return res.json({ success: true, data });
 });
