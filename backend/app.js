@@ -7,6 +7,7 @@ const morgan = require('morgan');
 const healthRoutes = require('./routes/healthRoutes');
 const authRoutes = require('./routes/authRoutes');
 const adminUserRoutes = require('./routes/adminUserRoutes');
+const adminRoutes = require('./routes/adminRoutes');
 const farmerRoutes = require('./routes/farmerRoutes');
 const marketplaceRoutes = require('./routes/marketplaceRoutes');
 const { notFound, errorHandler } = require('./middleware/errorHandler');
@@ -35,6 +36,7 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads'), { dotfiles: 
 app.use('/api', healthRoutes);
 app.use('/api/auth', authRoutes);
 app.use('/api/admin/users', adminUserRoutes);
+app.use('/api/admin', adminRoutes);
 app.use('/api/farmer', farmerRoutes);
 app.use('/api/marketplace', marketplaceRoutes);
 app.use(notFound);

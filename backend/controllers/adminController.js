@@ -1,3 +1,4 @@
+
 const adminModel = require('../models/adminModel');
 
 function asyncHandler(handler) {
